@@ -1,0 +1,1 @@
+Command to embed a logo in .py: pyinstaller --onefile --windowed --icon=icon.ico file_organizer.py
